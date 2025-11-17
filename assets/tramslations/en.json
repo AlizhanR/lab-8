@@ -1,0 +1,36 @@
+{
+  "home": {
+    "welcome": "Hello user!",
+    "edited": "This is edited text",
+    "switch_ru": "RU",
+    "switch_kz": "KZ"
+  },
+
+  "registration": {
+    "title": "Registration Page",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "confirm_password": "Confirm Password",
+    "phone": "Phone Number (+7...)",
+    "submit": "Submit",
+
+    "error_name": "Name cannot be empty",
+    "error_email": "Email cannot be empty",
+    "error_email_at": "Email must contain '@'",
+    "error_password": "Password cannot be empty",
+    "error_password_length": "Password must be at least 6 characters",
+    "error_password_match": "Passwords do not match",
+    "error_phone_empty": "Phone number cannot be empty",
+    "error_phone_start": "Phone number must start with +7",
+    "error_phone_digits": "Only digits allowed after +7"
+  },
+
+  "userinfo": {
+    "title": "User Info",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "back": "Back"
+  }
+}

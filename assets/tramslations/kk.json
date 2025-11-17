@@ -1,0 +1,36 @@
+{
+  "home": {
+    "welcome": "Қолданушы, сәлем!",
+    "edited": "Бұл өзгертілген мәтін",
+    "switch_ru": "РУ",
+    "switch_kz": "ҚЗ"
+  },
+
+  "registration": {
+    "title": "Тіркелу беті",
+    "name": "Аты",
+    "email": "Email",
+    "password": "Құпия сөз",
+    "confirm_password": "Құпия сөзді қайталау",
+    "phone": "Телефон нөмірі (+7...)",
+    "submit": "Жіберу",
+
+    "error_name": "Аты бос болмауы керек",
+    "error_email": "Email бос болмауы керек",
+    "error_email_at": "Email '@' белгісін қамтуы керек",
+    "error_password": "Құпия сөз бос болмауы керек",
+    "error_password_length": "Құпия сөз кемінде 6 символ болуы керек",
+    "error_password_match": "Құпия сөздер сәйкес емес",
+    "error_phone_empty": "Телефон нөмірі бос болмауы керек",
+    "error_phone_start": "Телефон нөмірі +7 দিয়ে басталуы керек",
+    "error_phone_digits": "+7 кейін тек сандар болуы керек"
+  },
+
+  "userinfo": {
+    "title": "Пайдаланушы ақпараты",
+    "name": "Аты",
+    "email": "Email",
+    "phone": "Телефон",
+    "back": "Артқа"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "home": {
+    "welcome": "Привет, пользователь!",
+    "edited": "Это изменённый текст",
+    "switch_ru": "РУ",
+    "switch_kz": "ҚЗ"
+  },
+
+  "registration": {
+    "title": "Страница регистрации",
+    "name": "Имя",
+    "email": "Email",
+    "password": "Пароль",
+    "confirm_password": "Подтвердите пароль",
+    "phone": "Номер телефона (+7...)",
+    "submit": "Отправить",
+
+    "error_name": "Имя не может быть пустым",
+    "error_email": "Email не может быть пустым",
+    "error_email_at": "Email должен содержать '@'",
+    "error_password": "Пароль не может быть пустым",
+    "error_password_length": "Пароль должен быть не менее 6 символов",
+    "error_password_match": "Пароли не совпадают",
+    "error_phone_empty": "Номер телефона не может быть пустым",
+    "error_phone_start": "Телефон должен начинаться с +7",
+    "error_phone_digits": "После +7 допускаются только цифры"
+  },
+
+  "userinfo": {
+    "title": "Информация о пользователе",
+    "name": "Имя",
+    "email": "Email",
+    "phone": "Телефон",
+    "back": "Назад"
+  }
+}
